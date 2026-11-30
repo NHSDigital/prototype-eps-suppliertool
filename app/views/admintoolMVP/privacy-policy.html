@@ -1,0 +1,140 @@
+{% extends 'layout.html' %} 
+{% block head %}
+  <link rel="stylesheet" href="/nhsuk-frontend/nhsuk-frontend.min.css">
+  <link rel="stylesheet" href="/assets/sass/main.css">
+  {% endblock %}
+  {% block header %}
+    {% from "header/macro.njk" import header %}
+
+{{ header({
+  logo: {
+    href: "#",
+    ariaLabel: "Transfer patients to a new pharmacy homepage"
+  },
+  service: {
+    text: "Transfer patients to a new pharmacy",
+    href: "#"
+  },
+  account: {
+    items: [
+      {
+        text: "Leon S Kennedy (Regional Manager)",
+        icon: true
+      },
+     
+      {
+        text: "Log out",
+        href: "#",
+        id: "masthead-logout-button"
+      }
+    ]
+  },
+  navigation: {
+    items: [
+      {
+        text: "Transfer or remove patients",
+        href: "/admintoolMVP/clear-and-start"
+       
+      },
+      {
+  text: "In progress and completed",
+  href: "/admintoolMVP/processing-page"
+}
+    ]
+  }
+}) }}
+
+{% endblock %}
+  
+
+  
+{% block pageTitle %} Privacy policy
+{%endblock %} 
+
+{% block content %}
+<div class="nhsuk-grid-row">
+  <div class="nhsuk-grid-column-full-width">
+
+
+<h1> Privacy notice for this service  </h1>
+<h2>Introduction</h2>
+<p>This privacy notice will explain: </p>
+<ul>
+  <li>why we collect information about you (we call this 'personal data') </li>
+  <li>what we do with it, including who we share it with</li>
+  <li>how long we keep it for and where we store it </li>
+  <li>our legal basis for using it</li>
+  <li>what your data protection rights are</li>
+</ul>
+<p>This notice means NHS England when using 'we', 'us' and 'our'.</p>
+
+<h2>About this service</h2>
+<p>This service allows a small number of NHS England staff to transfer patients from one pharmacy code to another in bulk, or remove patients from a pharmacy code in bulk.</p>
+
+<h2>What data we collect</h2>
+<p>We collect a range of your personal data, including:</p>
+<ul>
+  <li>identifiable data – through signing in using <a href="#">NHS CIS2 Authentication (opens in a new tab)</a>, we store your CIS2 Unique User ID (UUID), name, role and organisation name </li>
+  <li>usage data – information about how you interact with this service, including your IP address, browser type, operating system and activity logs </li>
+  <li>device information – information about the device you use to access this service, such as device type and device identifiers</li>
+</ul>
+
+<h2>Where we get your data from</h2>
+<p>We collect data directly from you when you use this service (for example, authenticating and transferring patients from one pharmacy code to another).</p>
+
+<h2>How we use your data</h2>
+<p> We use your personal data for the following purposes:</p>
+<ul>
+  <li>to provide core functionality – we process your data to enable you to use this service </li>
+  <li>service improvement – we analyse your usage patterns to understand how you use this service and improve its functionality. To do this, we put small files called 'analytic cookies' on your device using a software called Amazon CloudWatch RUM. These cookies are optional. The information collected includes: the type of device you used, your browser type, your operating system, the date and time you used the service and how you interacted with the service. For more information, see our<a href="#">cookie policy</a> </li>
+  <li>audit and security – we collect activity logs of actions you have taken for monitoring and audit purposes. We process your authentication credentials, usage data and device information to ensure the security of the service </li>
+  <li>answer enquiries and investigate issues with the service – if you contact us about any issues you are having with the service, we need to process your data to investigate and resolve the issue you raised</li>
+  <li>to comply with our legal obligations – we process your data to comply with our legal obligation to operate the service and any other any applicable laws or regulations</li>
+</ul>
+
+<h2>Our legal basis for data processing</h2>
+<ol>
+  <li>Legal obligation: Article 6(1)(c) of UK GDPR. This is because the Secretary of State for Health and Social Care has issued NHS England with a legal Direction to provide the Electronic Prescriptions Service, which includes the Prescription Tracker. This Direction is called the <a href="#">Spine Services (No.2) 2014 Direction (opens in a new tab)</a>.</li>
+  <li>Legal obligation: Article 9(2)(h) of UK GDPR along with Schedule 1(1)(2) of the Data Protection Act 2018. The processing is necessary for the purposes of the management of health or social care systems and services on the basis of domestic law in the Spine Services (No.2) Directions 2014.</li>
+</ol>
+<p>Under data protection law, NHS England is a ‘joint controller’ with the Secretary of State. This means that we have jointly decided what personal data to collect and how it will be used to provide the Electronic Prescriptions Service (including the Prescription Tracker) in accordance with the Spine Services (No.2) 2014 Direction.</p>
+<h2>Who we share data with </h2>
+<p>We may share your data with: </p>
+<ul>
+  <li>legal authorities – if required by law, we may disclose your personal data to law enforcement or other legal entities </li>
+</ul>
+<h2>How long we keep your data for </h2>
+<p>We will keep your personal data for as long as necessary to fulfil the purposes for which it was collected, including for legal or reporting requirements. Specific periods include:</p>
+<ul>
+  <li>account data, which is kept for 2 years</li>
+  <li>system data, which is kept for 1 year </li>
+  <li>analytical data, which is kept for 2 years </li>
+</ul>
+
+<h2>Where we store your data</h2>
+<p>Your data is securely stored in the United Kingdom (UK). </p>
+<h2>Your data protection rights </h2>
+<p>You can exercise your rights by emailing us at<a href="#">england.contactus@nhs.net</a>.</p>
+<ul>
+  <li>Your right to be informed: you have the right to be told how and why we are using your personal data. We have published this privacy notice to provide you with this information. </li>
+  <li>Your right to get copies of your data: you have the right to ask us for copies of your personal data (right of access). For more information, see <a href="#">how to make a subject access request (opens in a new tab)</a>. </li>
+  <li>Your right to get your data corrected: you have the right to ask us to correct (rectify) your personal data if you think it is inaccurate or incomplete. </li>
+  <li>Your right to limit how we use your data: you have the right to ask us to limit the way we use your personal data (restrict processing) in certain circumstances. </li>
+  <li>Right to withdraw consent: you have the right to withdraw consent for analytical cookies to be placed on your device by selecting ‘Reject analytics cookies’. See our <a href="#">cookie policy</a> for more information.</li>
+  
+</ul>
+
+<p>If you need to report any issues about exercising your rights, email NHS England's Data Protection Officer at <a href="#">england.dpo@nhs.net</a> </p>
+<h2>Changes to this notice  </h2>
+<p>We may update this notice from time to time. Any changes will be posted on this page with the new effective date. We encourage you to review this document periodically to stay informed about how we protect and use your personal data. </p>
+<p>This notice was last updated on [date].</p>
+
+<h2>Security of your data </h2>
+<p>We take reasonable measures to protect your personal data from unauthorised access, use or disclosure. This includes using encryption, secure servers and regular security audits. However, no system is completely secure and we cannot guarantee the absolute security of your data. </p>
+
+<h2>Contact information and right to complain</h2>
+<p>We take our responsibility to look after your data very seriously. If you have any questions or concerns about how NHS England uses your data, contact our Data Protection Officer at <a href="#">england.dpo@nhs.net</a> </p>
+<p>If you are not happy with our response, you have the right to make a complaint about how we are using your data to the Information Commissioner’s Office by calling <a href="#">0303 123 1113</a> or <a href="#">complain on the ICO website (opens in new tab)</a> .</p>
+</div>
+</div>
+{% endblock %}
