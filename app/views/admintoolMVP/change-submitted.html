@@ -138,7 +138,27 @@
         Pharmacy code
       </th>
       <td class="nhsuk-table__cell">
-        {% if recordType == "removal" %}{{ record.pharmacyCode }}<br>{{ record.pharmacyName }}{% else %}{{ data.OldODSCodeRem }}<br>{{ data.oldPharmacyName }}{% endif %}
+        {% if recordType == "removal" %}{{ record.pharmacyCode }}{% else %}{{ data.OldODSCodeRem }}{% endif %}
+      </td>
+    </tr>
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        Removal started
+      </th>
+      <td class="nhsuk-table__cell">
+        {% if recordType == "removal" %}{{ record.date }} at 10:00 {% else %}
+        {{ data.transferDate }} at {{ data.transferTime }}
+        {% endif %}
+      </td>
+    </tr>
+       <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        Removal finished
+      </th>
+      <td class="nhsuk-table__cell">
+        {% if recordType == "removal" %}{{ record.date }} at 10:15 {% else %}
+       {{ data.transferEndDate }} at {{ data.transferEndTime }}
+        {% endif %}
       </td>
     </tr>
     <tr class="nhsuk-table__row">
@@ -184,26 +204,7 @@
         918723948123<br>143654323456<br>567890123456<br>
       </td>
     </tr>
-       <tr class="nhsuk-table__row">
-      <th class="nhsuk-table__header" scope="row">
-        Removal started
-      </th>
-      <td class="nhsuk-table__cell">
-        {% if recordType == "removal" %}{{ record.date }} at 10:00 {% else %}
-        {{ data.transferDate }} at {{ data.transferTime }}
-        {% endif %}
-      </td>
-    </tr>
-       <tr class="nhsuk-table__row">
-      <th class="nhsuk-table__header" scope="row">
-        Removal finished
-      </th>
-      <td class="nhsuk-table__cell">
-        {% if recordType == "removal" %}{{ record.date }} at 10:15 {% else %}
-       {{ data.transferEndDate }} at {{ data.transferEndTime }}
-        {% endif %}
-      </td>
-    </tr>
+       
   </tbody>
 </table>
 
@@ -513,8 +514,8 @@
 <div class="nhsuk-card">
   <div class="nhsuk-card__heading-container">
     <h2 class="nhsuk-card__heading nhsuk-heading-m">
-      {% if data.nominationAction == "change" %} Transfer
-      {% elif data.nominationAction == "remove" %} Removal
+      {% if data.nominationAction == "change" %} Transfer details
+      {% elif data.nominationAction == "remove" %} Removal details
       {% endif %}
     </h2>
  
