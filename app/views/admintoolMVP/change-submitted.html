@@ -270,6 +270,26 @@
     </tr>
     <tr class="nhsuk-table__row">
       <th class="nhsuk-table__header" scope="row">
+        Transfer started
+      </th>
+      <td class="nhsuk-table__cell">
+        {% if recordType == "transfer" %} {{ record.startedAt or (record.date ~ " at 10:00") }} {% else %}  
+        {{ data.transferDate }} at {{ data.transferTime }}
+        {% endif %}
+      </td>
+    </tr>
+       <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        Transfer finished
+      </th>
+      <td class="nhsuk-table__cell">
+       {% if recordType == "transfer" %} {{ record.finishedAt or (record.date ~ " at 10:15") }} {% else %}
+       {{ data.transferEndDate }} at {{ data.transferEndTime }}
+       {% endif %}
+      </td>
+    </tr>
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
         Number of NHS numbers transferred
       </th>
       <td class="nhsuk-table__cell">
@@ -310,26 +330,7 @@
         918723948123<br>143654323456<br>567890123456<br>
       </td>
     </tr>
-       <tr class="nhsuk-table__row">
-      <th class="nhsuk-table__header" scope="row">
-        Transfer started
-      </th>
-      <td class="nhsuk-table__cell">
-        {% if recordType == "transfer" %} {{ record.startedAt or (record.date ~ " at 10:00") }} {% else %}  
-        {{ data.transferDate }} at {{ data.transferTime }}
-        {% endif %}
-      </td>
-    </tr>
-       <tr class="nhsuk-table__row">
-      <th class="nhsuk-table__header" scope="row">
-        Transfer finished
-      </th>
-      <td class="nhsuk-table__cell">
-       {% if recordType == "transfer" %} {{ record.finishedAt or (record.date ~ " at 10:15") }} {% else %}
-       {{ data.transferEndDate }} at {{ data.transferEndTime }}
-       {% endif %}
-      </td>
-    </tr>
+       
   </tbody>
 </table>
 
@@ -489,7 +490,7 @@
       </td>
     </tr>
 
-    
+    <!-- NOT FOR MVP-->
     <tr class="nhsuk-table__row">
       <th class="nhsuk-table__header" scope="row">
         Estimated end time
@@ -603,7 +604,7 @@
 
 
 {% endif %}
-
+<!-- 
 {% if record %}
 
 {% else %}
@@ -611,12 +612,10 @@
 <a class="nhsuk-button" href= "/admintoolMVP/clear-and-start">
   Start a new transfer or removal
 </a>
-
-
-
-
 </div>
 {% endif %}
+-->
+
 
 {% if recordType == "processing" and record.serviceNowNumber == "SCTASK0322481" %}
 <script>
