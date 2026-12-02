@@ -74,7 +74,7 @@
             {% set record = submission.record %}
             <tr class="nhsuk-table__row">
               <th class="nhsuk-table__header" scope="row">
-                {{ record.date }}{% if record.time %}<br>{{ record.time }}{% endif %}
+                {{ record.date }}
               </th>
               <td class="nhsuk-table__cell">{{ record.serviceNowNumber }}</td>
               {% set type = record.submissionType if submission.recordType == "processing" else ("Transfer" if submission.recordType == "transfer" else "Removal") %}
