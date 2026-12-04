@@ -1529,10 +1529,10 @@ const START_PAGE_ERRORS3 = {
   "empty-service-now":     { field: "ServiceNowNumber",    text: "Enter a ServiceNow number" },
   "empty-old-ods":         { field: "OldODSCode",          text: "Enter the current pharmacy code" },
   "empty-new-ods":         { field: "NewODSCode",          text: "Enter the new pharmacy code" },
-  "empty-file":            { field: "file-transfer",       text: "Select a file of NHS numbers" },
+  "empty-file":            { field: "file-transfer",       text: "Choose a file of NHS numbers" },
   "empty-service-now-rem": { field: "ServiceNowNumberRem", text: "Enter a ServiceNow number" },
   "empty-old-ods-rem":     { field: "OldODSCodeRem",       text: "Enter the pharmacy code" },
-  "empty-file-rem":        { field: "file-remove",         text: "Select a file of NHS numbers" }
+  "empty-file-rem":        { field: "file-remove",         text: "Choose a file of NHS numbers" }
 };
 const REMOVE_TAB_FIELDS3 = ["ServiceNowNumberRem", "OldODSCodeRem", "file-remove"];
 
