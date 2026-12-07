@@ -4,13 +4,12 @@
   <link rel="stylesheet" href="/assets/sass/main.css">
   {% endblock %}
   {% block header %}
- {% from "header/macro.njk" import header %}
+    {% from "header/macro.njk" import header %}
 
-{% if error == "noAcc" %}
 {{ header({
   logo: {
     href: "#",
-    ariaLabel: "Transfer patients to a new pharmacy "
+    ariaLabel: "Transfer patients to a new pharmacy homepage"
   },
   service: {
     text: "Transfer patients to a new pharmacy",
@@ -19,28 +18,31 @@
   account: {
     items: [
       {
-        text: "Eddie Gluskin (Regional Manager)",
+        text: "Leon S Kennedy (Regional Manager)",
         icon: true
       },
+     
       {
         text: "Log out",
-        href: "#"
+        href: "#",
+        id: "masthead-logout-button"
       }
+    ]
+  },
+  navigation: {
+    items: [
+      {
+        text: "Transfer or remove patients",
+        href: "/admintoolMVP/clear-and-start"
+       
+      },
+      {
+  text: "In progress and completed",
+  href: "/admintoolMVP/processing-page"
+}
     ]
   }
 }) }}
-{% else %}
-{{ header({
-  logo: {
-    href: "#",
-    ariaLabel: "Transfer patients to a new pharmacy "
-  },
-  service: {
-    text: "Transfer patients to a new pharmacy",
-    href: "#"
-  }
-}) }}
-{% endif %}
 
 {% endblock %}
 
@@ -68,8 +70,8 @@
       <li>screen readers do not announce when the content has loaded after a user is shown the ‘Loading’ spinner, so there is no non-visual indication that something has changed</li>
     </ul>
     <h2>Feedback and contact information</h2>
-    <p>If you find any problems not listed on this page or think we're not meeting accessibility requirements, email epssupport@nhs.net.</p>
-    <p>If you need information on this website in a different format, email epssupport@nhs.net.</p>
+    <p>If you find any problems not listed on this page or think we're not meeting accessibility requirements, email <a>epssupport@nhs.net</a>.</p>
+    <p>If you need information on this website in a different format, email <a>epssupport@nhs.net</a>.</p>
     <p>We will consider your request and get back to you within 5 working days.</p>
   </div>
     <h2>Enforcement procedure</h2>
