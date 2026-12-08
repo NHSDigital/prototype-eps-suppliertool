@@ -1,0 +1,282 @@
+{% extends 'layout.html' %} 
+{% block head %}
+  <link rel="stylesheet" href="/nhsuk-frontend/nhsuk-frontend.min.css">
+  <link rel="stylesheet" href="/assets/sass/main.css">
+  {% endblock %}
+  {% block header %}
+    {% from "header/macro.njk" import header %}
+
+{{ header({
+  logo: {
+    href: "#",
+    ariaLabel: "Transfer patients to a new pharmacy homepage"
+  },
+  service: {
+    text: "Transfer patients to a new pharmacy",
+    href: "#"
+  },
+  account: {
+    items: [
+      {
+        text: "Leon S Kennedy (Regional Manager)",
+        icon: true
+      },
+     
+      {
+        text: "Log out",
+        href: "#",
+        id: "masthead-logout-button"
+      }
+    ]
+  },
+  navigation: {
+    items: [
+      {
+        text: "Transfer or remove patients",
+        href: "/admintoolMVP/clear-and-start"
+       
+      },
+      {
+  text: "In progress and completed",
+  href: "/admintoolMVP/processing-page"
+}
+    ]
+  }
+}) }}
+
+{% endblock %}
+
+{% block pageTitle %}Cookie policy 
+{%endblock %} 
+
+{% block content %}
+<div class="nhsuk-grid-row">
+  <div class="nhsuk-grid-column-full-width">
+<h1>Cookie policy</h1>
+<h2>NHS England uses cookies on the transfer patients to a new pharmacy service. </h2>
+<p>For information about how we store your data, check our <a href="/admintoolMVP/privacy-policy">privacy policy</a> for this service. </p>
+<h2>What are cookies? </h2>
+<p>Cookies are small files that are put on your phone, tablet, laptop or computer when you use a website or app. Some cookies make a website or app work and others store information about how you use a service, such as the pages you visit. </p>
+<p>Cookies are not viruses or computer programs. They are very small so do not take up much space. </p>
+<h2>How we use cookies </h2>
+<p>We use cookies to make our service work and keep it secure. These are also known as essential cookies.  </p>
+<p>We also use cookies to measure how you use our service, such as which links you click on. These are also known as analytics cookies and we will only use them if you say it’s ok.</p>
+<h2>Cookies that make this service work </h2>
+<p>We use cookies to keep this service secure and fast.</p>
+<details class="nhsuk-details">
+  <summary class="nhsuk-details__summary">
+    <span class="nhsuk-details__summary-text">
+      List of cookies that measure how you use this service 
+    </span>
+  </summary>
+  <div class="nhsuk-details__text">
+   <table class="nhsuk-table nhsuk-table--compact">
+ 
+  <thead class="nhsuk-table__head">
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="col">
+        Cookie name 
+      </th>
+      <th class="nhsuk-table__header" scope="col">
+        Purpose 
+      </th>
+      <th class="nhsuk-table__header" scope="col">
+        Expires 
+      </th>
+     
+    </tr>
+  </thead>
+  <tbody class="nhsuk-table__body">
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        cookie-consent 
+      </th>
+      <td class="nhsuk-table__cell">
+        Saves your cookie consent settings 
+      </td>
+      <td class="nhsuk-table__cell">
+        When you close the browser (if you do not use the banner) or 1 year (if you use the banner) 
+      </td>
+    
+    </tr>
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        CognitoIdentityServiceProvider.[unique ID].LastAuthUser 
+      </th>
+      <td class="nhsuk-table__cell">
+        A security cookie used by Amazon Web Services (AWS). Stores authentication information about the user that has logged in for security purposes 
+      </td>
+      <td class="nhsuk-table__cell">
+        1 year 
+      </td>
+     
+    </tr>
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        CognitoIdentityServiceProvider.[unique ID].accessToken 
+      </th>
+      <td class="nhsuk-table__cell">
+       A security cookie used by AWS. Makes the service work by allow the user to access all parts of the service for security purposes 
+      </td>
+      <td class="nhsuk-table__cell">
+        1 year 
+      </td>
+   
+    </tr>
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        CognitoIdentityServiceProvider.[unique ID].clockDrift 
+      </th>
+      <td class="nhsuk-table__cell">
+        A security cookie used by AWS. Makes the service to work by helping all parts of the service to stay in sync for security purposes 
+      </td>
+      <td class="nhsuk-table__cell">
+        1 year 
+      </td>
+    
+    </tr>
+      <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        CognitoIdentityServiceProvider.[unique ID].idToken 
+      </th>
+      <td class="nhsuk-table__cell">
+        A security cookie used by AWS. Stores information about the user that has logged in for security purposes 
+      </td>
+      <td class="nhsuk-table__cell">
+        1 year 
+      </td>
+    
+    </tr>
+      <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        CognitoIdentityServiceProvider.[unique ID].oauthMetadata 
+      </th>
+      <td class="nhsuk-table__cell">
+        A security cookie used by AWS. Stores authentication information about the user for security purposes 
+      </td>
+      <td class="nhsuk-table__cell">
+        1 year 
+      </td>
+    
+    </tr>
+      <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        CognitoIdentityServiceProvider.[unique ID].refreshToken 
+      </th>
+      <td class="nhsuk-table__cell">
+        A security cookie used by AWS. Keeps the user’s session active for security purposes 
+      </td>
+      <td class="nhsuk-table__cell">
+        1 year 
+      </td>
+    </tr>
+   
+  </tbody>
+</table>
+
+    
+    
+
+  </div>
+</details>
+<p>These cookies can only be turned off by changing your browser’s or device’s cookie settings. This service might not work properly if all cookies are turned off, because it needs the essential cookies to work. </p>
+  
+<h2>Cookies that measure how you use this service </h2>
+<p>We use software called Amazon CloudWatch RUM to collect anonymous information about how you use this service, such as which pages you visit or what you click on. For information about how Amazon stores your data, check the <a>Amazon CloudWatch RUM privacy policy</a>.</p>
+<details class="nhsuk-details">
+  <summary class="nhsuk-details__summary">
+    <span class="nhsuk-details__summary-text">
+     List of cookies that measure how you use this service 
+    </span>
+  </summary>
+  <div class="nhsuk-details__text">
+   <table class="nhsuk-table nhsuk-table--compact">
+ 
+  <thead class="nhsuk-table__head">
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="col">
+        Cookie name 
+      </th>
+      <th class="nhsuk-table__header" scope="col">
+        Purpose 
+      </th>
+      <th class="nhsuk-table__header" scope="col">
+        Expires 
+      </th>
+     
+    </tr>
+  </thead>
+  <tbody class="nhsuk-table__body">
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        cwr_s 
+      </th>
+      <td class="nhsuk-table__cell">
+        Used by Amazon CloudWatch RUM. Tells us how you use our website by reading the previous page you visited 
+      </td>
+      <td class="nhsuk-table__cell">
+        When you close the browser 
+      </td>
+    
+    </tr>
+    <tr class="nhsuk-table__row">
+      <th class="nhsuk-table__header" scope="row">
+        cwr_u 
+      </th>
+      <td class="nhsuk-table__cell">
+       Used by Amazon CloudWatch RUM. Tells us if you've used our website before 
+      </td>
+      <td class="nhsuk-table__cell">
+        When you close the browser 
+      </td>
+     
+    </tr>
+   
+ 
+    
+    
+    
+    
+   
+  </tbody>
+</table>
+  </div>
+</details>
+
+<p>We will only use these cookies if you say it’s ok. We'll use a cookie to save your settings. </p>
+<div class="nhsuk-form-group">
+  <fieldset class="nhsuk-fieldset" aria-describedby="example-hints-hint">
+    <legend class="nhsuk-fieldset__legend nhsuk-fieldset__legend--m">
+      <h2 class="nhsuk-fieldset__heading">
+        Choose if we can use cookies to measure how you use this service 
+      </h2>
+    </legend>
+    <div class="nhsuk-hint" id="example-hints-hint">
+     You can visit this page at any time to change your cookie settings. 
+    </div>
+    <div class="nhsuk-radios" data-module="nhsuk-radios">
+      <div class="nhsuk-radios__item">
+        <input class="nhsuk-radios__input" id="example-hints" name="exampleHints" type="radio" value="email">
+        <label class="nhsuk-label nhsuk-radios__label" for="example-hints">
+          Use cookies to measure how I use this service 
+        </label>
+      </div>
+      <div class="nhsuk-radios__item">
+        <input class="nhsuk-radios__input" id="example-hints-2" name="exampleHints" type="radio" value="phone">
+        <label class="nhsuk-label nhsuk-radios__label" for="example-hints-2">
+         Do not use cookies to measure how I use this service 
+        </label>
+      </div>
+     
+    </div>
+  </fieldset>
+</div>
+  <button class="nhsuk-button" data-module="nhsuk-button" type="submit">
+Save my cookie settings 
+</button>
+<h2>Changes to this cookie policy </h2>
+<p>If this cookie policy changes, you will see the cookie banner again next time you visit this service. You can check this policy for any changes to the cookies that we use. </p>
+
+</div>
+</div>
+{% endblock %}
