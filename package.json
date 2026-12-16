@@ -8,6 +8,6 @@
   },
   "dependencies": {
     "express": "^5.2.0",
-    "nhsuk-prototype-kit": "^8.5.0"
+    "nhsuk-prototype-kit": "^8.6.1"
   }
 }
